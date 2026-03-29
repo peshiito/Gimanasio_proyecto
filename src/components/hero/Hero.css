@@ -1,0 +1,141 @@
+/* Contenedor principal */
+.HeroContainer {
+  width: 100%;
+  padding: 0 8%;
+  box-sizing: border-box;
+  color: #ffffff;
+}
+
+.Info {
+  max-width: 800px;
+  animation: fadeIn 1.2s ease-out;
+}
+
+/* Tipografía */
+.main-title {
+  font-size: clamp(2.5rem, 5vw, 4.5rem); /* Se adapta al tamaño de pantalla */
+  margin: 0;
+  font-weight: 800;
+  text-transform: uppercase;
+  line-height: 1.1;
+}
+
+.typewriter-container {
+  font-size: clamp(1.2rem, 2vw, 1.8rem);
+  min-height: 1.6em;
+  margin: 1rem 0;
+}
+
+.purple-accent {
+  color: #bc6ff1; /* Violeta Eléctrico */
+  text-shadow: 0 0 15px rgba(188, 111, 241, 0.4);
+}
+
+.description {
+  font-size: 1.1rem;
+  color: #c0c0c0;
+  max-width: 550px;
+  line-height: 1.6;
+  margin-bottom: 2.5rem;
+}
+
+/* Botones */
+.ButtonsGroup {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 4rem;
+}
+
+button {
+  padding: 14px 32px;
+  font-size: 1rem;
+  font-weight: 700;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background-color: #bc6ff1;
+  color: #fff;
+  border: none;
+  box-shadow: 0 4px 15px rgba(188, 111, 241, 0.3);
+}
+
+.btn-primary:hover {
+  background-color: #9d4edd;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background: rgba(255, 255, 255, 0.05);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(5px);
+}
+
+.btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: #fff;
+}
+
+/* Stats con Glassmorphism */
+.StatsGrid {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.stat-card {
+  background: rgba(22, 22, 29, 0.4); /* Gris Asfalto transparente */
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(188, 111, 241, 0.2);
+  padding: 20px 35px;
+  border-radius: 16px;
+  min-width: 140px;
+  text-align: center;
+}
+
+.stat-card h4 {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #bc6ff1;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.stat-card p {
+  margin: 5px 0 0;
+  font-size: 1.8rem;
+  font-weight: 800;
+}
+
+/* Animación de entrada */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .StatsGrid {
+    justify-content: center;
+  }
+  .Info {
+    text-align: center;
+  }
+  .ButtonsGroup {
+    justify-content: center;
+  }
+  .description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
