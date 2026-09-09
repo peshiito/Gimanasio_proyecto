@@ -1,0 +1,36 @@
+.accordion__item {
+  border-bottom: 1px solid var(--divider);
+  padding: 1.1rem 0;
+}
+
+.accordion__trigger {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1.05rem;
+  list-style: none;
+}
+
+.accordion__trigger::-webkit-details-marker {
+  display: none;
+}
+
+.accordion__chevron {
+  color: var(--accent);
+  transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1);
+  flex-shrink: 0;
+}
+
+.accordion__item[open] .accordion__chevron {
+  transform: rotate(180deg);
+}
+
+.accordion__panel {
+  padding-top: 0.9rem;
+  color: var(--ink-muted);
+  max-width: 60ch;
+  line-height: 1.7;
+}

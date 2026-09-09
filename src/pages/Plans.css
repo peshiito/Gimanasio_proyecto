@@ -1,0 +1,86 @@
+.pricing-grid {
+  align-items: stretch;
+}
+
+.pricing-card {
+  position: relative;
+  gap: 0;
+}
+
+.pricing-card--highlight {
+  border-color: var(--accent);
+  border-width: 2px;
+  background: var(--accent-tint);
+  transform: scale(1.02);
+}
+
+.pricing-card__flag {
+  position: absolute;
+  top: 1.4rem;
+  right: 1.4rem;
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+
+.pricing-card__desc {
+  color: var(--ink-muted);
+  margin-top: 0.6rem;
+  min-height: 2.6em;
+}
+
+.pricing-card__price {
+  margin: 1.4rem 0;
+  display: flex;
+  align-items: baseline;
+  gap: 0.4rem;
+}
+
+.pricing-card__price .mono {
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+
+.pricing-card__period {
+  color: var(--ink-faint);
+  font-size: 0.9rem;
+}
+
+.pricing-card__features {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1.6rem;
+  flex-grow: 1;
+}
+
+.pricing-card__features li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  color: var(--ink-muted);
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.pricing-card__features svg {
+  color: var(--accent);
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+}
+
+.pricing-note {
+  margin-top: 2rem;
+  text-align: center;
+  color: var(--ink-faint);
+  font-size: 0.85rem;
+  max-width: 70ch;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (max-width: 900px) {
+  .pricing-card--highlight {
+    transform: none;
+  }
+}

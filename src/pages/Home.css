@@ -1,0 +1,142 @@
+.stats-strip {
+  background: var(--bg-elevated);
+  border-bottom: 1px solid var(--divider);
+  padding: 2.5rem 0;
+}
+
+.stats-strip__row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+.stats-strip .stat {
+  text-align: center;
+}
+
+/* Cómo funciona: pasos + imagen de apoyo al costado */
+.how-it-works {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.how-it-works__image {
+  min-height: 380px;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.steps__item {
+  border-top: 2px solid var(--border);
+  padding-top: 1.2rem;
+}
+
+.steps__number {
+  color: var(--accent);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.steps__item h3 {
+  font-size: 1.15rem;
+  margin: 0.6rem 0 0.5rem;
+}
+
+.steps__item p {
+  color: var(--ink-muted);
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+/* Tarjetas "Explorá": foto de fondo + scrim + texto blanco */
+.preview-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 220px;
+  height: 100%;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  padding: 1.5rem;
+  background-size: cover;
+  background-position: center;
+  isolation: isolate;
+}
+
+.preview-card__scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: linear-gradient(180deg, rgba(17, 17, 17, 0.15) 0%, rgba(17, 17, 17, 0.75) 100%);
+  transition: background-color 200ms ease;
+}
+
+.preview-card__body {
+  position: relative;
+  z-index: 1;
+  color: #fff;
+}
+
+.preview-card__body p {
+  color: rgba(255, 255, 255, 0.82);
+  margin-top: 0.4rem;
+}
+
+.preview-card__arrow {
+  position: relative;
+  z-index: 1;
+  color: #fff;
+  flex-shrink: 0;
+  align-self: flex-end;
+  margin-top: auto;
+  padding-top: 1rem;
+  transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.preview-card:hover .preview-card__arrow {
+  transform: translateX(4px);
+}
+
+.preview-card:hover .preview-card__scrim {
+  background: linear-gradient(180deg, rgba(17, 17, 17, 0.05) 0%, rgba(232, 56, 42, 0.55) 100%);
+}
+
+.home-testimonials article p {
+  color: var(--ink);
+  font-size: 1.02rem;
+  line-height: 1.6;
+}
+
+.home-testimonials__cta {
+  display: flex;
+  justify-content: center;
+  margin-top: 2.5rem;
+}
+
+@media (max-width: 900px) {
+  .how-it-works {
+    grid-template-columns: 1fr;
+  }
+  .how-it-works__image {
+    min-height: 260px;
+    order: -1;
+  }
+}
+
+@media (max-width: 700px) {
+  .stats-strip__row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .steps {
+    grid-template-columns: 1fr;
+  }
+}

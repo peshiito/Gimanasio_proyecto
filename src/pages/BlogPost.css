@@ -1,0 +1,28 @@
+.blog-post {
+  max-width: 720px;
+}
+
+.blog-post__title {
+  font-size: clamp(2.2rem, 5vw, 3.2rem);
+  margin-top: 0.8rem;
+}
+
+.blog-post__meta {
+  display: block;
+  color: var(--ink-faint);
+  margin-top: 0.8rem;
+  font-size: 0.85rem;
+}
+
+.blog-post__body {
+  margin-top: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.3rem;
+}
+
+.blog-post__body p {
+  color: var(--ink-muted);
+  font-size: 1.08rem;
+  line-height: 1.8;
+}
