@@ -3,9 +3,15 @@ import Button from "../components/ui/Button";
 import { plans, waLink } from "../content/siteContent";
 import { CheckIcon, WhatsAppIcon } from "../components/icons/Icons";
 import plansHero from "../assets/planes.jpg";
+import useSeo from "../hooks/useSeo";
 import "./Plans.css";
 
 export default function Plans() {
+  useSeo({
+    title: "Planes y precios | gimnasio.",
+    description: "Básico, Full o Elite. Elegí el plan que se ajusta a tu nivel de compromiso y consultá por WhatsApp.",
+  });
+
   return (
     <>
       <header className="photo-hero" style={{ backgroundImage: `url(${plansHero})`, minHeight: "34vh" }}>

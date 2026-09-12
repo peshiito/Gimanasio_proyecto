@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.gimnasio.com.ar/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://www.gimnasio.com.ar/nosotros</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.gimnasio.com.ar/disciplinas</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.gimnasio.com.ar/disciplinas/musculacion</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.gimnasio.com.ar/disciplinas/funcional</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.gimnasio.com.ar/disciplinas/crossfit</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.gimnasio.com.ar/disciplinas/spinning</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.gimnasio.com.ar/disciplinas/yoga</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.gimnasio.com.ar/disciplinas/boxeo</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.gimnasio.com.ar/disciplinas/pilates</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.gimnasio.com.ar/disciplinas/personalizado</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.gimnasio.com.ar/disciplinas/nutricion</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.gimnasio.com.ar/disciplinas/recuperacion</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.gimnasio.com.ar/sedes</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.gimnasio.com.ar/sedes/sede-centro</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.gimnasio.com.ar/sedes/sede-norte</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.gimnasio.com.ar/sedes/sede-sur</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.gimnasio.com.ar/planes</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.gimnasio.com.ar/entrenadores</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.gimnasio.com.ar/resultados</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.gimnasio.com.ar/blog</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.gimnasio.com.ar/blog/errores-primera-semana</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://www.gimnasio.com.ar/blog/que-comer-antes-y-despues</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://www.gimnasio.com.ar/blog/cardio-en-ayunas</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://www.gimnasio.com.ar/blog/movilidad-entrenamiento-invisible</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://www.gimnasio.com.ar/faq</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.gimnasio.com.ar/contacto</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.gimnasio.com.ar/terminos-y-condiciones</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
+</urlset>

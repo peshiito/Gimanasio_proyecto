@@ -3,6 +3,7 @@ import Reveal from "../components/ui/Reveal";
 import { disciplines } from "../content/siteContent";
 import { DumbbellIcon, FlameIcon, HeartPulseIcon, SaladIcon, ShieldIcon, StarIcon, ArrowRightIcon } from "../components/icons/Icons";
 import disciplinasHero from "../assets/nosotros-2.jpg";
+import useSeo from "../hooks/useSeo";
 import "./Disciplines.css";
 
 const iconMap = {
@@ -19,6 +20,11 @@ const iconMap = {
 };
 
 export default function Disciplines() {
+  useSeo({
+    title: "Disciplinas | gimnasio.",
+    description: "Musculación, funcional, CrossFit, spinning, yoga, boxeo, pilates y más. Elegí tu disciplina y encontrá en qué sede está disponible.",
+  });
+
   return (
     <>
       <header className="photo-hero" style={{ backgroundImage: `url(${disciplinasHero})`, minHeight: "40vh" }}>

@@ -5,6 +5,7 @@ import Reveal from "../components/ui/Reveal";
 import Button from "../components/ui/Button";
 import CountUp from "../components/ui/CountUp";
 import { ArrowRightIcon, WhatsAppIcon } from "../components/icons/Icons";
+import useSeo from "../hooks/useSeo";
 import { marquee, howItWorks, hero, results, finalCta, waLink } from "../content/siteContent";
 import comofuncionaSupport from "../assets/comofunciona-support.jpg";
 import nosotrosImg from "../assets/nosotros-1.jpg";
@@ -23,6 +24,12 @@ const previewImages = {
 };
 
 export default function Home() {
+  useSeo({
+    title: "gimnasio. — Musculación, CrossFit, Yoga y más en Buenos Aires",
+    description:
+      "Gimnasio con 3 sedes en Buenos Aires: musculación, funcional, CrossFit, spinning, yoga, boxeo, pilates y nutrición deportiva. Escribinos por WhatsApp y arrancá con tu evaluación física gratuita.",
+  });
+
   return (
     <>
       <Hero />

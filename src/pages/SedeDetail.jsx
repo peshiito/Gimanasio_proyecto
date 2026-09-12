@@ -3,10 +3,16 @@ import Reveal from "../components/ui/Reveal";
 import Button from "../components/ui/Button";
 import { sedes, disciplines, trainers, schedule, waLink } from "../content/siteContent";
 import { WhatsAppIcon, CheckIcon, CarIcon, ClockIcon } from "../components/icons/Icons";
+import useSeo from "../hooks/useSeo";
 
 export default function SedeDetail() {
   const { slug } = useParams();
   const sede = sedes.find((s) => s.slug === slug);
+
+  useSeo({
+    title: sede ? `${sede.name} | gimnasio.` : "Sedes | gimnasio.",
+    description: sede ? `${sede.tagline} ${sede.address}.` : undefined,
+  });
 
   if (!sede) return <Navigate to="/sedes" replace />;
 

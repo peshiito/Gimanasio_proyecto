@@ -2,8 +2,14 @@ import { Link } from "react-router-dom";
 import Reveal from "../components/ui/Reveal";
 import { sedes } from "../content/siteContent";
 import { MapPinIcon, ArrowRightIcon } from "../components/icons/Icons";
+import useSeo from "../hooks/useSeo";
 
 export default function Sedes() {
+  useSeo({
+    title: "Sedes | gimnasio.",
+    description: "3 sedes en Buenos Aires — Centro, Zona Norte y Zona Sur. Encontrá la más cercana y su equipamiento.",
+  });
+
   return (
     <>
       <header className="page-hero container">

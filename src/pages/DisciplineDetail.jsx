@@ -3,6 +3,7 @@ import Reveal from "../components/ui/Reveal";
 import Button from "../components/ui/Button";
 import { disciplines, sedes, waLink } from "../content/siteContent";
 import { ClockIcon, UsersIcon, WhatsAppIcon, ArrowRightIcon } from "../components/icons/Icons";
+import useSeo from "../hooks/useSeo";
 
 const disciplineImages = import.meta.glob("../assets/disciplinas/*.jpg", { eager: true, import: "default" });
 
@@ -13,6 +14,11 @@ function imageFor(slug) {
 export default function DisciplineDetail() {
   const { slug } = useParams();
   const discipline = disciplines.find((d) => d.slug === slug);
+
+  useSeo({
+    title: discipline ? `${discipline.name} | gimnasio.` : "Disciplinas | gimnasio.",
+    description: discipline?.description,
+  });
 
   if (!discipline) return <Navigate to="/disciplinas" replace />;
 

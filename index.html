@@ -1,20 +1,92 @@
 <!doctype html>
-<html lang="en">
+<html lang="es-AR">
   <head>
     <meta charset="UTF-8" />
+
+    <!-- Íconos -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="theme-color" content="#111111" />
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO base. El título y la descripción por página se actualizan en
+         runtime (ver src/content/seo.js) — esto es el fallback antes de que
+         React monte, y lo que usan los crawlers que no ejecutan JS. -->
+    <title>gimnasio. — Musculación, CrossFit, Yoga y más en Buenos Aires</title>
     <meta
       name="description"
-      content="gimnasio. — musculación, funcional, CrossFit, spinning, yoga, boxeo y más en 3 sedes. Escribinos por WhatsApp y arrancá con tu evaluación física gratuita."
+      content="Gimnasio con 3 sedes en Buenos Aires: musculación, funcional, CrossFit, spinning, yoga, boxeo, pilates y nutrición deportiva. Escribinos por WhatsApp y arrancá con tu evaluación física gratuita."
     />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://www.gimnasio.com.ar/" />
+
+    <!-- Open Graph / Facebook, WhatsApp, etc. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="gimnasio." />
+    <meta property="og:locale" content="es_AR" />
+    <meta property="og:url" content="https://www.gimnasio.com.ar/" />
+    <meta property="og:title" content="gimnasio. — Musculación, CrossFit, Yoga y más en Buenos Aires" />
+    <meta
+      property="og:description"
+      content="Gimnasio con 3 sedes en Buenos Aires: musculación, funcional, CrossFit, spinning, yoga, boxeo, pilates y nutrición deportiva. Escribinos por WhatsApp y arrancá con tu evaluación física gratuita."
+    />
+    <meta property="og:image" content="https://www.gimnasio.com.ar/og/cover.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="gimnasio. — Musculación, CrossFit, Yoga y más en Buenos Aires" />
+    <meta
+      name="twitter:description"
+      content="Gimnasio con 3 sedes en Buenos Aires: musculación, funcional, CrossFit, spinning, yoga, boxeo, pilates y nutrición deportiva."
+    />
+    <meta name="twitter:image" content="https://www.gimnasio.com.ar/og/cover.jpg" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap"
       rel="stylesheet"
     />
-    <title>gimnasio.</title>
+
+    <!-- Datos estructurados (schema.org) para que Google entienda que es
+         un gimnasio real con varias sedes. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ExerciseGym",
+        "name": "gimnasio.",
+        "url": "https://www.gimnasio.com.ar/",
+        "logo": "https://www.gimnasio.com.ar/icon-512.png",
+        "image": "https://www.gimnasio.com.ar/og/cover.jpg",
+        "description": "Gimnasio con 3 sedes en Buenos Aires: musculación, funcional, CrossFit, spinning, yoga, boxeo, pilates y nutrición deportiva.",
+        "priceRange": "$$",
+        "areaServed": "Buenos Aires, Argentina",
+        "sameAs": ["https://instagram.com/gimnasio.ar", "https://facebook.com/gimnasio.ar", "https://tiktok.com/@gimnasio.ar"],
+        "department": [
+          {
+            "@type": "ExerciseGym",
+            "name": "gimnasio. Sede Centro",
+            "address": { "@type": "PostalAddress", "streetAddress": "Av. Corrientes 1850", "addressLocality": "CABA", "addressRegion": "Buenos Aires", "addressCountry": "AR" }
+          },
+          {
+            "@type": "ExerciseGym",
+            "name": "gimnasio. Sede Norte",
+            "address": { "@type": "PostalAddress", "streetAddress": "Av. Maipú 2120", "addressLocality": "Vicente López", "addressRegion": "Buenos Aires", "addressCountry": "AR" }
+          },
+          {
+            "@type": "ExerciseGym",
+            "name": "gimnasio. Sede Sur",
+            "address": { "@type": "PostalAddress", "streetAddress": "Av. Mitre 1340", "addressLocality": "Avellaneda", "addressRegion": "Buenos Aires", "addressCountry": "AR" }
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>

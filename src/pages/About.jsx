@@ -1,9 +1,15 @@
 import Reveal from "../components/ui/Reveal";
+import useSeo from "../hooks/useSeo";
 import { about } from "../content/siteContent";
 import nosotrosHero from "../assets/nosotros-1.jpg";
 import nosotrosSupport from "../assets/nosotros-2.jpg";
 
 export default function About() {
+  useSeo({
+    title: "Nosotros | gimnasio.",
+    description: "Conocé la historia de gimnasio., nuestros pilares y cómo acompañamos tu progreso en 3 sedes de Buenos Aires.",
+  });
+
   return (
     <>
       <header className="photo-hero" style={{ backgroundImage: `url(${nosotrosHero})` }}>
